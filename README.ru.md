@@ -1,6 +1,8 @@
 # TombPad · Shadow of the Tomb Raider
 
-**[Скачать для Windows · TombPad-Windows.zip](https://github.com/scvnkl/shadow-of-the-tomb-raider-dualsense/releases/latest/download/TombPad-Windows.zip)**  ·  [English](README.md)
+[English](README.md) · **Русский** · [Español](README.es.md) · [Français](README.fr.md) · [Deutsch](README.de.md) · [Italiano](README.it.md) · [Português (Brasil)](README.pt-BR.md) · [Polski](README.pl.md) · [Українська](README.uk.md) · [简体中文](README.zh-CN.md)
+
+**[Скачать для Windows · TombPad-Windows.zip](https://github.com/scvnkl/shadow-of-the-tomb-raider-dualsense/releases/latest/download/TombPad-Windows.zip)**
 
 Управление с DualSense, значки PlayStation, вибрация и адаптивные курки для **Shadow of the Tomb Raider** на Windows. Автозапуск рассчитан на **Epic Games**. TombPad напрямую считывает DualSense, а игра видит виртуальный DualShock 4. Папка игры остаётся без изменений.
 

@@ -1,6 +1,8 @@
 # TombPad · Shadow of the Tomb Raider
 
-**[Download for Windows · TombPad-Windows.zip](https://github.com/scvnkl/shadow-of-the-tomb-raider-dualsense/releases/latest/download/TombPad-Windows.zip)**  ·  [Русская инструкция](README.ru.md)
+**English** · [Русский](README.ru.md) · [Español](README.es.md) · [Français](README.fr.md) · [Deutsch](README.de.md) · [Italiano](README.it.md) · [Português (Brasil)](README.pt-BR.md) · [Polski](README.pl.md) · [Українська](README.uk.md) · [简体中文](README.zh-CN.md)
+
+**[Download for Windows · TombPad-Windows.zip](https://github.com/scvnkl/shadow-of-the-tomb-raider-dualsense/releases/latest/download/TombPad-Windows.zip)**
 
 DualSense controls, PlayStation prompts, rumble and adaptive trigger profiles for **Shadow of the Tomb Raider** on Windows. Automatic launch targets **Epic Games**. TombPad reads DualSense HID directly and presents a virtual DualShock 4 to the game. It does not modify the game folder.
 
