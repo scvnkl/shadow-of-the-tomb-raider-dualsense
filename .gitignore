@@ -1,0 +1,10 @@
+/build/
+/dist/
+/target/
+*.exe
+*.dll
+*.zip
+*.log
+*.ini
+*.pdb
+*.nupkg
